@@ -1,0 +1,691 @@
+{
+  "terminal": {
+    "prompt": "$ ",
+    "initial_message_logged_out": "ft_transcendenceへようこそ！'login'または'register'と入力して開始してください。",
+    "welcome_message_logged_in": "おかえりなさい、{{username}}さん！コマンド一覧は'help'と入力してください。"
+  },
+  "userProfile": {
+    "default_username": "プレイヤー607",
+    "two_fa_status": "2要素認証 {{status}}",
+    "two_fa_hint": "ターミナルで\"2fa enable/disable\"を使用してください",
+    "game_stats_title": "ゲーム統計",
+    "stats_games": "ゲーム",
+    "stats_wins": "勝利",
+    "stats_win_rate": "勝率",
+    "match_history_title": "対戦履歴",
+    "tab_1v1": "1対1",
+    "tab_tournament": "トーナメント",
+    "no_1v1_matches": "まだ1対1の対戦はありません",
+    "no_tournament_matches": "まだトーナメントの対戦はありません",
+    "victory": "勝利",
+    "defeat": "敗北",
+    "tournament_type": "トーナメント",
+    "you": "あなた",
+    "versus": "対",
+    "rank_prefix": "R",
+    "champion": "🏆 チャンピオン",
+    "runner_up": "🥈 準優勝",
+    "semi_finalist": "🥉 準決勝進出者",
+    "unknown_date": "不明な日付",
+    "round": "ラウンド {{num}}",
+    "unknown_player": "不明なプレイヤー",
+    "versus_short": "対",
+    "you_badge": "あなた",
+    "uploadingProfilePicture": "プロフィール画像をアップロードしています...",
+    "profilePictureUploadedSuccessfully": "プロフィール画像が正常にアップロードされました！",
+    "userProfileUpdatedWithNewAvatar": "🖼️ 新しいアバターでユーザープロフィールが更新されました",
+    "failedToRefreshUserProfileAfterAvatarUpload": "アバターアップロード後にユーザープロフィールを更新できませんでした:",
+    "avatarUploadFailed": "アバターのアップロードに失敗しました:",
+    "failedToUploadProfilePictureTryAgain": "プロフィール画像のアップロードに失敗しました。「set avatar」コマンドで後で再試行できます。",
+    "uploadingAvatar": "アバターをアップロードしています...",
+    "avatarUpdatedSuccessfully": "✅ アバターが正常に更新されました！",
+    "failedToUploadAvatar": "アバターのアップロードに失敗しました",
+    "avatarUploadFailedWithMessage": "❌ アバターのアップロードに失敗しました: {{message}}",
+    "tournament_final": "決勝",
+    "tournament_semifinal": "準決勝{{num}}試合"
+  },
+  "loginModal": {
+    "welcome_back": "おかえりなさい",
+    "sign_in_account": "アカウントにサインインしてください",
+    "email": "メールアドレス",
+    "enter_email": "メールアドレスを入力してください",
+    "password": "パスワード",
+    "enter_password": "パスワードを入力してください",
+    "sign_in": "サインイン",
+    "continue_with_google": "Googleで続行",
+    "no_account_signup": "アカウントをお持ちではありませんか？サインアップ",
+    "signing_in": "サインイン中...",
+    "google_login_failed": "Googleログインの開始に失敗しました。もう一度お試しください。",
+    "login_failed": "ログインに失敗しました。資格情報を確認して、もう一度お試しください。"
+  },
+  "registerModal": {
+    "create_account": "アカウント作成",
+    "join_community": "コミュニティに参加しましょう",
+    "email": "メールアドレス",
+    "enter_email": "メールアドレスを入力してください",
+    "password": "パスワード",
+    "enter_password": "パスワードを入力してください",
+    "confirm_password": "パスワードを確認",
+    "confirm_your_password": "パスワードを確認してください",
+    "username": "ユーザー名",
+    "enter_username": "ユーザー名を入力してください",
+    "profile_picture_optional": "プロフィール画像（オプション）",
+    "choose_image": "画像を選択",
+    "file_size_formats": "最大ファイルサイズ：5MB。対応形式：JPG、PNG、GIF、WEBP",
+    "sign_up_with_google": "Googleでサインアップ",
+    "already_have_account_signin": "すでにアカウントをお持ちですか？サインイン",
+    "creating_account": "アカウント作成中...",
+    "registration_failed_try_again": "登録に失敗しました。もう一度お試しください。",
+    "failed_initiate_google_registration": "Google登録の開始に失敗しました。もう一度お試しください。",
+    "file_size_limit": "ファイルサイズは5MB未満でなければなりません",
+    "invalid_image_file": "有効な画像ファイルを選択してください",
+    "please_wait_validation": "フィールドを検証中です。お待ちください。"
+  },
+  "twoFAModal": {
+    "enable_2fa_title": "2要素認証を有効にする",
+    "setting_up_2fa": "2FAを設定中...",
+    "scan_qr_code_instruction": "認証アプリ（Google Authenticator、Authyなど）でこのQRコードをスキャンしてください",
+    "manual_entry_code": "手動入力コード:",
+    "enter_verification_code": "認証コードを入力",
+    "enable_2fa_button": "2FAを有効にする",
+    "two_factor_authentication_title": "2要素認証",
+    "enter_6_digit_code": "認証アプリから6桁のコードを入力してください",
+    "verification_code": "認証コード",
+    "disable_2fa_title": "2要素認証を無効にする",
+    "enter_code_to_disable": "2要素認証を無効にするには、現在の2FAコードを入力してください",
+    "current_verification_code": "現在の認証コード",
+    "disable_2fa_button": "2FAを無効にする",
+    "enter_6_digit_code_error": "6桁のコードを入力してください",
+    "setup_data_not_found_error": "設定データが見つかりません。更新してもう一度お試しください。",
+    "enabling_2fa": "有効化中...",
+    "session_refreshed_error": "セッションが更新されました。新しいQRコードをスキャンしてもう一度お試しください。",
+    "setup_session_expired_error": "設定セッションの有効期限が切れました。2FA設定を閉じてからもう一度開いてください。",
+    "disabling_2fa": "無効化中...",
+    "qr_code_refreshed": "セキュリティのためQRコードが更新されました",
+    "token_already_used_wait": "このコードは既に使用されています。新しいコードをお待ちください（30秒）。",
+    "invalid_token_wait_new": "無効なコードです。認証アプリの現在のコードを確認して再度お試しください。"
+  },
+  "gameEndModal": {
+    "victory": "勝利！",
+    "good_game": "良い試合でした！",
+    "congratulations": "おめでとうございます！",
+    "winner_announcement": "{{winnerName}}の勝利！",
+    "match_stats": "試合統計",
+    "final_score": "最終スコア",
+    "total_rounds": "総ラウンド",
+    "game_mode": "ゲームモード",
+    "next_match": "次の試合",
+    "view_tournament_results": "トーナメント結果を見る",
+    "view_profile": "プロフィールを見る",
+    "ai_won": "AIがゲームに勝利しました",
+    "title": "ゲーム結果",
+    "ai_difficulty": "AI難易度",
+    "ai_difficulty_easy": "簡単",
+    "ai_difficulty_medium": "普通",
+    "ai_difficulty_hard": "難しい"
+  },
+  "gameSetupModal": {
+    "select_game_mode": "ゲームモードを選択",
+    "vs_ai": "対AI",
+    "challenge_ai_opponent": "AI相手に挑戦",
+    "local": "ローカル",
+    "play_with_friends": "友達とプレイ",
+    "remote": "リモート",
+    "play_online": "オンラインでプレイ",
+    "select_opponent": "対戦相手を選択",
+    "search_friends": "友達を検索...",
+    "send_invite": "招待を送る",
+    "no_friends_found": "友達が見つかりません",
+    "play_with_a_guest": "ゲストと対戦",
+    "tournament": "トーナメント",
+    "play_tournament_with_3_guests": "3人のゲストとトーナメントで対戦",
+    "enter_guest_names": "{{count}}人のゲストプレイヤー名を入力",
+    "enter_guest_name": "ゲストプレイヤー名を入力",
+    "guest_player_nickname": "ゲストプレイヤー{{number}}のニックネーム",
+    "enter_guest_player_name_placeholder": "ゲストプレイヤー{{number}}の名前を入力してください...",
+    "enter_nicknames_hint": "ゲストプレイヤーのニックネームを入力してください（各最大20文字）",
+    "enter_nickname_hint": "ゲストプレイヤーのニックネームを入力してください（最大20文字）",
+    "start_game": "ゲーム開始",
+    "ai_difficulty_title": "AIの難易度",
+    "choose_challenge_level": "挑戦レベルを選択してください",
+    "easy": "簡単",
+    "medium": "普通",
+    "hard": "難しい",
+    "easy_description": "反応が遅く、ミスが多い（2秒ごとに更新）",
+    "medium_description": "バランスの取れたゲームプレイ、良い挑戦（1秒ごとに更新）",
+    "hard_description": "素早い反応、戦略的なプレイ（0.5秒ごとに更新）",
+    "start_ai_game": "AI対戦を開始"
+  },
+  "fileModal": {
+    "select_file": "ファイルを選択",
+    "click_or_drag_drop": "クリックして選択またはドラッグ＆ドロップ",
+    "max_size_formats": "最大サイズ：{{size}} • {{formats}}",
+    "remove_file": "ファイルを削除",
+    "file_size_too_large": "ファイルサイズは{{maxSize}}未満である必要があります",
+    "file_type_not_supported": "サポートされていないファイルタイプです。{{accept}}を選択してください",
+    "selectAvatarTitle": "アバターを選択"
+  },
+  "newTournamentTestModal": {
+    "title": "トーナメント垂直フローテスト",
+    "logged_in_user": "ログイン中のユーザー:",
+    "not_logged_in": "未ログイン",
+    "login_required": "ログインユーザー情報がありません。ログイン後にご利用ください。",
+    "tournament_id": "トーナメントID:",
+    "start_tournament": "トーナメント開始",
+    "enter_participant_names": "参加者のニックネームを入力:",
+    "logged_in_user_name": "ログイン中のユーザー: {{username}}",
+    "guest": "ゲスト {{guestNum}}",
+    "final_winner": "最終優勝者: {{winnerName}}",
+    "tournament_details": "トーナメント詳細情報:",
+    "enter_all_guest_names": "すべてのゲストのニックネームを入力してください。",
+    "default_user_name": "User1",
+    "tournament_creation_failed": "トーナメント作成失敗",
+    "bracket": "トーナメント表",
+    "match_detail": "Match {{matchNum}}: {{player1}} 対 {{player2}}",
+    "start_match": "Match {{matchNum}} 開始",
+    "match_in_progress": "Match in progress...",
+    "match_completed": "Match completed. Winner: {{winner}}",
+    "select_match_winner": "Match {{matchNum}} 勝者を選択:",
+    "final_match_detail": "決勝: {{player1}} 対 {{player2}}",
+    "start_final": "決勝開始",
+    "final_in_progress": "Final match in progress...",
+    "final_completed": "Final match completed. Winner: {{winner}}",
+    "select_final_winner": "決勝勝者を選択:",
+    "view_tournament_details": "トーナメント詳細情報を確認",
+    "tournament_details_fetch_failed": "トーナメント詳細情報の取得に失敗しました",
+    "bracket_title": "トーナメント表",
+    "match_start_prompt": "Match {{matchNum}} 開始準備完了。クリックして開始:",
+    "start_match_button": "Match {{matchNum}} 開始",
+    "select_winner_prompt": "Match {{matchNum}} の勝者を選択:",
+    "final_start_prompt": "決勝戦開始準備完了。クリックして開始:",
+    "start_final_button": "決勝開始",
+    "select_final_winner_prompt": "決勝戦の勝者を選択:",
+    "view_tournament_details_button": "トーナメント詳細情報を表示"
+  },
+  "common": {
+    "or": "または",
+    "cancel": "キャンセル",
+    "select": "選択",
+    "back": "戻る",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "close": "閉じる",
+    "vs": "対",
+    "confirm": "確認",
+    "dash": "-",
+    "enabled": "有効",
+    "disabled": "無効",
+    "verify": "確認",
+    "verifying": "確認中...",
+    "invalid_input": "無効な入力",
+    "error_occurred_try_again": "エラーが発生しました。もう一度お試しください。",
+    "mock_data": "モックデータ",
+    "live_api": "ライブAPI",
+    "bytes": "バイト",
+    "kilobytes": "KB",
+    "megabytes": "MB",
+    "gigabytes": "GB",
+    "remove": "削除",
+    "error": {
+      "unknownError": "不明なエラー"
+    },
+    "status": {
+      "exists": "存在する",
+      "notFound": "見つからない"
+    },
+    "player": {
+      "unknown": "不明"
+    },
+    "id": "ID"
+  },
+  "header": {
+    "title": "ECHO PONG v1.0.0"
+  },
+  "mainContent": {
+    "gameViewComingSoon": "ゲームビュー（近日公開）",
+    "welcomeMessage": "ECHO PONGへようこそ",
+    "loginPrompt": "続行するにはログインしてください"
+  },
+  "statusBar": {
+    "notLoggedIn": "ログインしていません",
+    "route": "ルート: ",
+    "authenticating": "認証中..."
+  },
+  "validation": {
+    "passwords_match": "パスワードが一致しました",
+    "email_already_registered": "このメールアドレスは既に登録されています。",
+    "username_already_taken": "ユーザー名は既に使用されています。",
+    "passwords_do_not_match": "パスワードが一致しません",
+    "invalid_email_format": "無効なメールアドレス形式です",
+    "password_too_short": "パスワードは8文字以上である必要があります。",
+    "password_too_long": "パスワードは15文字以下である必要があります。",
+    "password_meets_requirements": "パスワードはすべての要件を満たしています",
+    "nickname_too_short": "ニックネームは2文字以上である必要があります。",
+    "nickname_too_long": "ニックネームは12文字以下である必要があります。",
+    "nickname_invalid_chars": "ニックネームには、文字、数字、韓国語のみ使用できます。",
+    "email_required": "メールアドレスは必須です",
+    "password_required": "パスワードは必須です",
+    "password_length_invalid": "パスワードは8〜15文字の長さである必要があります",
+    "password_no_digit": "パスワードには少なくとも1つの数字（0-9）を含める必要があります",
+    "password_no_lowercase": "パスワードには少なくとも1つの小文字（a-z）を含める必要があります",
+    "password_no_uppercase": "パスワードには少なくとも1つの大文字（A-Z）を含める必要があります",
+    "password_no_special_char": "パスワードには少なくとも1つの特殊文字（@#%&!$*）を含める必要があります",
+    "nickname_required": "ニックネームは必須です",
+    "nickname_length_invalid": "ニックネームは2〜16文字である必要があります",
+    "invalid_url_format": "有効なURLを入力してください",
+    "checking_availability": "利用可能か確認中...",
+    "username_available": "ユーザー名は利用可能です。",
+    "email_available": "メールアドレスは利用可能です。",
+    "unable_to_check_availability": "利用可能か確認できませんでした。もう一度お試しください。",
+    "Invalid email format.": "無効なメール形式です。",
+    "duplicate_nickname_warning": "同じニックネームが存在します。"
+  },
+  "helpCommand": {
+    "api_status": "APIステータス",
+    "full_help_text": {
+      "true": "利用可能なコマンド:\n  help       - このヘルプメッセージを表示\n  profile    - ユーザープロフィールを表示 (profile <username>)\n  play       - ポンゲームを開始\n  logout     - 現在のセッションからログアウト\n  friend     - 友達を管理 (friend follow|unfollow|list)\n  2fa        - 2要素認証を管理 (2fa enable|disable|status)\n  set        - プロフィール設定を更新 (set avatar|name)\n  lang       - 言語を変更 (lang en|ko|ja)\n  man        - ゲームマニュアル (man controls|rules|ai|tournament|commands)\n  clear      - ターミナル画面をクリア",
+      "false": "利用可能なコマンド:\n  help       - このヘルプメッセージを表示\n  login      - アカウントにログイン\n  register   - 新しいアカウントを作成\n  lang       - 言語を変更 (lang en|ko|ja)\n  man        - ゲームマニュアル (man controls|rules|ai|tournament|commands)\n  clear      - ターミナル画面をクリア"
+    }
+  },
+  "manCommand": {
+    "usage": "使用法: man <セクション>",
+    "available_sections": "利用可能なセクション:\n  controls   - ゲーム操作方法とショートカット\n  rules      - ゲームルールとスコアシステム\n  ai         - AI難易度レベル\n  tournament - トーナメントモードガイド\n  commands   - ターミナルコマンドリファレンス",
+    "unknown_section": "未知のマニュアルセクション: {{section}}",
+    "controls": {
+      "title": "🎮 ゲーム操作方法",
+      "content": "═══════════════════════════════════════════════════════════\n\n🕹️  プレイヤー操作:\n   プレイヤー1: W (上) / S (下)\n   プレイヤー2: ↑ (上) / ↓ (下)\n\n⌨️  韓国語キーボードサポート:\n   ㅈ (Wキーの位置) / ㄴ (Sキーの位置) - プレイヤー1操作\n\n🎯 ゲームモード別操作:\n   • AIモード: ユーザーが右パドル(↑/↓)のみ操作\n   • ローカルマルチプレイヤー: 両方のパドルが操作可能\n\n💡 ヒント: キーを長押しで滑らかな動き、短押しで正確な操作"
+    },
+    "rules": {
+      "title": "📖 ゲームルール",
+      "content": "═══════════════════════════════════════════════════════════\n\n🏓 ポンゲームプレイ:\n   • パドルでボールを打ってポイントを獲得しましょう\n   • ボールの速度は各衝突で増加します\n   • ボールがあなたの側に届かないように防ぎましょう\n\n🎯 スコアシステム:\n   • 先に3ポイント獲得したプレイヤーがラウンド勝利\n   • 先に3ラウンド勝利したプレイヤーが試合勝利\n   • 相手がミスするとポイントを獲得します\n\n🏆 マッチタイプ:\n   • VS AI: コンピューター相手と対戦\n   • Local: 同一デバイスでゲストとプレイ\n   • Tournament: 4人トーナメントブラケット競技"
+    },
+    "ai": {
+      "title": "🤖 AI難易度レベル",
+      "content": "═══════════════════════════════════════════════════════════\n\n🟢 イージー:\n   • 遅い反応速度\n   • 時々ミスをする\n   • 初心者に最適\n\n🟡 ミディアム:\n   • バランスの取れたゲームプレイ\n   • 適度なチャレンジ\n   • ほとんどのプレイヤーにおすすめ\n\n🔴 ハード:\n   • 稲妻のような速い反射神経\n   • ほぼ完璧な精度\n   • 熟練プレイヤー専用の難易度\n\n💡 ヒント: イージーから始めて徐々に難易度を上げてみましょう！"
+    },
+    "tournament": {
+      "title": "🏆 トーナメントモード",
+      "content": "═══════════════════════════════════════════════════════════\n\n👥 トーナメント設定:\n   • 合計4人のプレイヤー (あなた + ゲスト3人)\n   • シングルイリミネーショントーナメント\n   • 準決勝 → 決勝の構造\n\n🎮 進行方式:\n   1. ゲストプレイヤー3人の名前を入力\n   2. トーナメントブラケットが生成されます\n   3. 順番に試合を進行\n   4. 勝者が次のラウンドに進出\n\n🥇 トーナメント報酬:\n   • チャンピオン: 金メダル 🏆\n   • 準優勝: 銀メダル 🥈\n   • 準決勝進出者: 銅メダル 🥉\n\n💡 ヒント: トーナメント結果は対戦履歴に保存されます！"
+    },
+    "commands": {
+      "title": "💻 ターミナルコマンド",
+      "content": "═══════════════════════════════════════════════════════════\n\n🔐 アカウントコマンド:\n   login      - アカウントにログイン\n   register   - 新しいアカウントを作成\n   logout     - ログアウト\n   profile    - ユーザープロフィールを表示\n\n🎮 ゲームコマンド:\n   play       - ポンゲームを開始\n   man        - ゲームマニュアルを表示\n\n👥 ソーシャルコマンド:\n   friend     - 友達を管理 (follow/unfollow/list)\n\n⚙️  設定:\n   2fa        - 2要素認証\n   set        - プロフィールを更新 (avatar/name)\n   lang       - 言語を変更 (en/ko/ja)\n   clear      - ターミナル画面をクリア\n\n💡 ヒント: 引数なしでコマンドを入力すると使用法ヘルプが表示されます！"
+    }
+  },
+  "loginCommand": {
+    "already_logged_in": "すでにログインしています。",
+    "failed_show_modal": "ログインモーダルの表示に失敗しました。"
+  },
+  "registerCommand": {
+    "logout_first": "新しいアカウントを登録するには、まずログアウトしてください。",
+    "failed_show_modal": "登録モーダルの表示に失敗しました。"
+  },
+  "logoutCommand": {
+    "not_logged_in": "ログインしていません。",
+    "logged_out_success": "ログアウトしました。"
+  },
+  "friendCommand": {
+    "login_first": "友達を管理するには、まずログインしてください。",
+    "usage": "使用法: friend <follow|unfollow|list> [username]",
+    "follow_usage": "  friend follow <username>   - ユーザーをフォロー",
+    "unfollow_usage": "  friend unfollow <username> - ユーザーのフォローを解除",
+    "list_usage": "  friend list                - 友達リストを表示",
+    "unknown_command": "不明な友達コマンド: {{subCommand}}",
+    "specify_username_to_follow": "フォローするユーザー名を指定してください。",
+    "following_user": "ユーザーをフォロー中: {{username}}...",
+    "follow_success": "✅ {{username}}を正常にフォローしました。",
+    "follow_failed": "❌ {{username}}のフォローに失敗しました。ユーザーが存在しないか、すでにフォローしている可能性があります。",
+    "specify_username_to_unfollow": "フォロー解除するユーザー名を指定してください。",
+    "unfollowing_user": "ユーザーのフォローを解除中: {{username}}...",
+    "not_following": "{{username}}をフォローしていません。",
+    "unfollow_success": "✅ {{username}}のフォローを正常に解除しました。",
+    "unfollow_failed": "❌ {{username}}のフォロー解除に失敗しました。このユーザーをフォローしていない可能性があります。",
+    "loading_friends": "友達リストを読み込み中...",
+    "empty_friends_list": "📝 あなたの友達リストは空です。",
+    "add_friends_hint": "   友達を追加するには\"friend follow <username>\"を使用してください。",
+    "your_friends": "📋 あなたの友達 ({{count}}):",
+    "failed_load_friends": "❌ 友達リストの読み込みに失敗しました。もう一度お試しください。"
+  },
+  "friend": {
+    "invalidResponseFormat": "無効な応答形式",
+    "failedToAddFriend": "友達の追加に失敗しました",
+    "failedToRemoveFriend": "友達の削除に失敗しました"
+  },
+  "profileCommand": {
+    "login_first": "プロフィールを表示するには、まずログインしてください。"
+  },
+  "playCommand": {
+    "login_first": "ゲームをプレイするには、まずログインしてください。",
+    "game_cancelled": "ゲームはキャンセルされました。",
+    "failed_start_game": "❌ ゲームの開始に失敗しました。もう一度お試しください。"
+  },
+  "twoFACommand": {
+    "login_first": "2FA設定を管理するには、まずログインしてください。",
+    "google_2fa_not_available_1": "❌ Google OAuthユーザーは2FAを利用できません。",
+    "google_2fa_not_available_2": "Googleアカウントはすでに安全なOAuth認証を使用しています。",
+    "google_2fa_not_available_3": "追加の2FA設定は不要です。",
+    "usage": "使用法: 2fa <enable|disable|status>",
+    "enable_usage": "  2fa enable  - 2段階認証を有効にする",
+    "disable_usage": "  2fa disable - 2段階認証を無効にする",
+    "status_usage": "  2fa status  - 2段階認証のステータスを確認する",
+    "twofa_already_enabled": "🔒 アカウントで2段階認証はすでに有効です。",
+    "starting_setup": "2段階認証の設定を開始しています...",
+    "enable_success": "✅ 2段階認証が正常に有効になりました！",
+    "account_more_secure": "アカウントのセキュリティが向上しました。",
+    "setup_cancelled": "2段階認証の設定がキャンセルされました。",
+    "failed_start_setup": "❌ 2段階認証の設定を開始できませんでした。もう一度お試しください。",
+    "twofa_already_disabled": "🔓 アカウントで2段階認証はすでに無効です。",
+    "starting_disable": "2段階認証の無効化プロセスを開始しています...",
+    "disable_success": "✅ 2段階認証が正常に無効になりました。",
+    "account_security_updated": "アカウントのセキュリティが更新されました。",
+    "disable_cancelled": "2段階認証の無効化プロセスがキャンセルされました。",
+    "failed_start_disable": "❌ 2段階認証の無効化を開始できませんでした。もう一度お試しください。",
+    "status_unavailable": "2段階認証のステータスを確認できません。再度ログインしてください。",
+    "current_status": "{{statusIcon}} 2段階認証ステータス: {{status}}",
+    "account_protected": "アカウントは追加のセキュリティ層で保護されています。",
+    "consider_enabling": "アカウントのセキュリティ向上のため、2段階認証の有効化を検討してください。"
+  },
+  "setCommand": {
+    "login_first": "設定を更新するには、まずログインしてください。",
+    "usage": "使用法: set <avatar|name> [new_name]",
+    "avatar_usage": "  set avatar     - アバターアップロードダイアログを開く",
+    "name_usage": "  set name <name>  - 表示名を更新する",
+    "failed_open_avatar_upload": "❌ アバターのアップロードを開けませんでした。もう一度お試しください。",
+    "set_name_usage": "使用法: set name <new_name>",
+    "set_name_example": "例: set name 新しいニックネーム",
+    "provide_valid_name": "有効な名前を入力してください。",
+    "updating_name": "名前を{{newName}}に更新中...",
+    "name_update_success": "✅ 名前の更新に成功しました。新しいニックネームは{{nickname}}です。",
+    "failed_update_name": "❌ 名前の更新に失敗しました。もう一度お試しください。"
+  },
+  "langCommand": {
+    "usage": "使用法: lang [en|ko|ja]",
+    "change_success": "言語が{{language}}に変更されました。",
+    "change_failed": "言語を{{lang}}に変更できませんでした。"
+  },
+  "auth": {
+    "sessionExpired": "セッションが期限切れです。再度ログインしてください。",
+    "loggedOutFromOtherTab": "別のタブからログアウトしました。",
+    "loggedInFromOtherTab": "別のタブで{{username}}さんがログインしました。",
+    "loginAgainPrompt": "'login' コマンドを使用して再度サインインしてください。",
+    "welcomeBack": "おかえりなさい、{{username}}さん！",
+    "typeHelp": "利用可能なコマンドを表示するには 'help' と入力してください。",
+    "googleLoginError": "Googleログイン中にエラーが発生しました。",
+    "googleLoginConflict": "このアカウントはすでに登録されている可能性があります。通常のログインをお試しください。",
+    "tryAgainLater": "後でもう一度お試しください。",
+    "accountInUse": "このアカウントは既に使用中です。ログアウトしてから再度お試しください。",
+    "twoFARequired": "二要素認証が必要です。確認コードを入力してください。",
+    "twoFACancelled": "二要素認証がキャンセルされました。",
+    "twoFAVerifying": "2FAコードを確認しています...",
+    "twoFAFailed": "二要素認証に失敗しました。もう一度お試しください。",
+    "twoFAFailedWithMessage": "二要素認証に失敗しました: {{message}}",
+    "invalidCode": "無効なコード",
+    "successfullyLoggedIn": "正常にログインしました。",
+    "successfullyLoggedInSessionTerminated": "正常にログインしました。前のセッションが終了されました。",
+    "loginFailed": "ログイン失敗",
+    "invalidResponseFromServer": "サーバーからの無効な応答",
+    "registrationFailed": "登録失敗",
+    "authenticationRequired": "認証が必要です",
+    "noAccessTokenForVerification": "検証に利用できるアクセストークンがありません",
+    "noAccessTokenFor2FAInit": "2FA初期化に利用できるアクセストークンがありません",
+    "noAccessTokenFor2FAActivation": "2FAアクティベーションに利用できるアクセストークンがありません",
+    "twoFAVerificationFailed": "2段階認証に失敗しました",
+    "noAccessTokenFor2FADeactivation": "2FA無効化に利用できるアクセストークンがありません",
+    "invalidApiResponseStructure": "無効なAPI応答構造: userInfoまたはmeがありません",
+    "invalidUserDataMissingName": "無効なユーザーデータ: 名前フィールドがありません"
+  },
+  "api": {
+    "genericError": "リクエスト処理中にエラーが発生しました。",
+    "unauthorized": "認証が必要です。再度ログインしてください。",
+    "forbidden": "アクセスが拒否されました。",
+    "notFound": "要求されたリソースが見つかりません。",
+    "serverError": "サーバーエラーが発生しました。後でもう一度お試しください。",
+    "networkError": "ネットワーク接続を確認して、もう一度お試しください。"
+  },
+  "baseApi": {
+    "cannotMakeRequestFromDisposedService": "解放されたサービスからリクエストを作成できません",
+    "mockLoadingFailed": "モックの読み込みに失敗しました",
+    "failedToLoadMockDataFor": "モックデータの読み込みに失敗しました:",
+    "tokenRefreshedSuccessfully": "🔄 BaseApiServiceでトークンが正常に更新されました",
+    "tokenRefreshFailed": "トークンの更新に失敗しました",
+    "authenticationFailed": "認証に失敗しました"
+  },
+  "user": {
+    "invalidApiResponseStructure": "無効なAPI応答構造: userInfoまたはmeがありません",
+    "invalidUserDataMissingName": "無効なユーザーデータ: 名前フィールドがありません",
+    "nameUpdateFailed": "名前の更新に失敗しました",
+    "userNotFoundOrNotInFriendsList": "ユーザー\"{{username}}\"は見つからないか、友達リストにいません。まず'friend follow {{username}}'で追加してください。"
+  },
+  "languages": {
+    "en": "英語",
+    "ko": "韓国語",
+    "ja": "日本語"
+  },
+  "game": {
+    "client": {
+      "error": {
+        "insufficientPlayerData": "GameClient エラー: プレイヤーデータが不足しています。",
+        "notEnoughPlayers": "GameClient エラー: ゲーム情報にプレイヤーが不足しています。"
+      },
+      "log": {
+        "webSocketConnected": "[LOG] GameClient WebSocket 接続成功",
+        "gameCanceledByServer": "サーバーによってゲームがキャンセルされました。",
+        "gameCanceledDuringPlay": "プレイ中にサーバーによってゲームがキャンセルされました。"
+      },
+      "player": {
+        "defaultPlayer1": "プレイヤー1",
+        "defaultPlayer2": "プレイヤー2",
+        "defaultUserPlayer": "プレイヤー",
+        "defaultUserPlayer1": "プレイヤー1",
+        "defaultGuestPlayer2": "プレイヤー2"
+      }
+    },
+    "page": {
+      "log": {
+        "decodedUserId": "JWTからデコードされたユーザーID:",
+        "tournamentCreated": "トーナメント作成済み:",
+        "localModeSelected": "ローカルモードが選択されました、ゲストニックネーム:",
+        "tournamentOpponents": "トーナメント対戦相手:",
+        "gameCanceledByUser": "ユーザーによってゲームがキャンセルされました",
+        "handlingUnexpectedExit": "予期せぬ終了を処理中 - ゲーム/トーナメントクライアントを破棄",
+        "destroyingExistingTournamentClient": "既存のトーナメントクライアントを破棄中",
+        "tournamentClientDecodedUserId": "トーナメントクライアント - JWTからデコードされたユーザーID:",
+        "accessTokenStatus": "セッションストレージからのアクセストークン:"
+      },
+      "error": {
+        "loginRequiredForTournament": "トーナメントに参加するにはユーザーログインが必要です。",
+        "tournamentCreationFailed": "トーナメント作成失敗:",
+        "failedToCreateGameOrTournament": "ゲームまたはトーナメントの作成に失敗しました:",
+        "guestNicknameRequired": "ローカルモードにはゲストニックネームが必要です。",
+        "threeGuestNicknamesRequired": "トーナメントモードには3人のゲストニックネームが必要です。",
+        "unsupportedGameMode": "サポートされていないゲームモード:"
+      },
+      "alert": {
+        "loginRequiredForTournament": "トーナメントに参加するにはログインが必要です。",
+        "tournamentCreationRateLimit": "トーナメント作成がすでに進行中です。しばらくしてからもう一度お試しください。",
+        "tournamentCreationFailed": "トーナメント作成に失敗しました: ",
+        "failedToStartGame": "ゲームを開始中にエラーが発生しました。"
+      },
+      "waitingScreen": {
+        "gameStarting": "ゲーム開始",
+        "waitingForServer": "サーバーを待機中..."
+      },
+      "button": {
+        "cancel": "キャンセル"
+      }
+    },
+    "renderer": {
+      "playerInfo": {
+        "defaultPlayerInitial": "P",
+        "defaultPlayer1": "プレイヤー1",
+        "defaultPlayer2": "プレイヤー2"
+      },
+      "round": "ラウンド {{round}}"
+    },
+    "inputHandler": {
+      "log": {
+        "activated": "[InputHandler] アクティブ化 - ローカルマルチプレイヤー: {{isLocalMultiplayer}}"
+      }
+    }
+  },
+  "tournament": {
+    "client": {
+      "bracketModal": {
+        "title": "トーナメントブラケット"
+      },
+      "error": {
+        "userIdRequired": "トーナメントに接続するには現在のユーザーIDが必要です。",
+        "matchInfoFetchFailed": "handleMatchFinish: 試合情報の取得に失敗しました"
+      },
+      "alert": {
+        "connectionFailedUserId": "トーナメント接続失敗。ユーザーIDが必要です。",
+        "connectionError": "トーナメント接続中にエラーが発生しました。"
+      },
+      "log": {
+        "connecting": "トーナメント {{tournamentId}} にユーザーID {{currentUserId}} で接続中",
+        "startingTournament": "トーナメントを開始中...",
+        "cancelingTournament": "トーナメントをキャンセル中..."
+      },
+      "waitingScreen": {
+        "title": "🏆 トーナメント開始 🏆",
+        "preparingBracket": "トーナメントブラケットを準備中...",
+        "initializing": "初期化中...",
+        "participantsTitle": "トーナメント参加者:",
+        "currentUser": "現在のユーザー (ID: {{userId}})",
+        "guestPlayer": "ゲストプレイヤー {{playerNum}}",
+        "tournamentId": "トーナメントID: {{tournamentId}}",
+        "autoStartTime": "⏳ トーナメントは5秒後に自動的に開始されます..."
+      },
+      "button": {
+        "cancelTournament": "トーナメントをキャンセル",
+        "startTournament": "🚀 トーナメント開始",
+        "cancel": "❌ キャンセル",
+        "starting": "🚀 開始中...",
+        "returnToMain": "メインメニューに戻る"
+      },
+      "bracket": {
+        "invalidData": "無効なブラケットデータ",
+        "semiFinal1": "準決勝1",
+        "final": "決勝",
+        "semiFinal2": "準決勝2"
+      },
+      "matchScreen": {
+        "title": "🏆 トーナメントマッチ 🏆",
+        "starting": "開始中...",
+        "loadingGame": "ゲームを読み込み中..."
+      },
+      "endScreen": {
+        "title": "🏆 トーナメント完了！ 🏆",
+        "winner": "勝者",
+        "finalResults": "最終結果:",
+        "firstPlace": "1位",
+        "secondPlace": "2位: 準優勝",
+        "thirdPlace": "3位: 3位"
+      },
+      "modal": {
+        "waitingForTournament": "トーナメントを待機中...",
+        "waitingForNextMatch": "次の試合を待機中..."
+      },
+      "status": {
+        "waitingForNextMatch": "次の試合を待機中...",
+        "startingTournament": "トーナメントを開始中..."
+      },
+      "nextMatchScreen": {
+        "title": "🎉 試合完了！ 🎉",
+        "waitingForNextMatch": "次の試合を待機中...",
+        "preparingNextRound": "次のラウンドを準備中...",
+        "pleaseWait": "トーナメントの進行をしばらくお待ちください。"
+      },
+      "countdown": {
+        "startingIn": "{{countdown}}秒で開始...",
+        "finished": "カウントダウン終了、トーナメントを開始中..."
+      },
+      "renderer": {
+        "vs": "vs",
+        "semifinal": "準決勝 {{number}}",
+        "loading_bracket": "ブラケット情報を読み込み中...",
+        "match_number": "試合 #{{matchId}}",
+        "you": "あなた",
+        "tournament_progress": "🏆 トーナメント進行中 🏆",
+        "match_result": "🏆 試合結果 🏆",
+        "winner": "勝者: {{winnerName}}",
+        "tournament_complete": "🏆 トーナメント完了！ 🏆",
+        "champion": "優勝者: {{winnerName}} - おめでとうございます！",
+        "next_match_in": "次の試合まで",
+        "game_starts_in": "ゲーム開始まで",
+        "home_button": "🏠 ホームに戻る",
+        "cancel_tournament": "トーナメントを退出",
+        "tournament_match_starting": "トーナメント試合開始",
+        "game_starting_soon": "ゲームが間もなく開始されます...",
+        "get_ready": "準備してください！",
+        "tbd": "未定"
+      },
+      "errorHandler": {
+        "error_title": "⚠️ エラー",
+        "confirm": "確認",
+        "validation_errors": {
+          "invalid_user_id": "無効なユーザーIDです。",
+          "invalid_tournament_id": "無効なトーナメントIDです。",
+          "invalid_match_data": "無効な試合データです。",
+          "invalid_game_result": "無効なゲーム結果データです。",
+          "invalid_player_name": "無効なプレイヤー名です。",
+          "invalid_game_score": "無効なゲームスコアです。",
+          "invalid_websocket_message": "無効なメッセージ形式です。",
+          "invalid_data": "無効なデータです。"
+        },
+        "websocket_errors": {
+          "connection_error": "トーナメント接続中にエラーが発生しました。もう一度お試しください。",
+          "connection_closed": "トーナメント接続が切断されました。",
+          "timeout": "トーナメントサーバーへの接続がタイムアウトしました。もう一度お試しください。",
+          "authorization_error": "このトーナメントへの参加権限がありません。",
+          "tournament_state_error": "トーナメントは既に終了しているか、参加できない状態です。"
+        },
+        "tournament_errors": {
+          "bracket_processing_error": "ブラケット情報の処理中にエラーが発生しました。",
+          "bracket_update_error": "ブラケット更新中にエラーが発生しました。",
+          "match_starting_error": "試合開始中にエラーが発生しました。",
+          "tournament_end_error": "トーナメント終了処理中にエラーが発生しました。"
+        }
+      },
+      "tournament_start": "トーナメント開始",
+      "match_start": "試合開始",
+      "player_id": "プレイヤー{{id}}"
+    }
+  },
+  "app": {
+    "loading_profile": "{{username}}のプロフィールを読み込み中...",
+    "failed_to_load_profile": "ユーザープロフィールの読み込みに失敗しました: ",
+    "user_not_found": "ユーザー \"{{username}}\" が見つからないか、アクセスできません。",
+    "game_container_not_found_error": "エラー: ゲームコンテナが見つかりません。",
+    "game_ended_return_profile": "ゲームが終了しました。プロフィールに戻ります。",
+    "starting_game": "{{mode}}ゲームを開始しています...",
+    "game_cancelled": "ゲームはキャンセルされました。",
+    "game_start_error": "エラー: ゲームを開始できませんでした。もう一度お試しください。",
+    "select_avatar": "アバターを選択",
+    "welcome_back": "おかえりなさい、{{username}}さん！",
+    "type_help_command": "利用可能なコマンドを表示するには\"help\"と入力してください。",
+    "account_created_success": "{{username}}のアカウントが正常に作成されました！",
+    "account_created_success_with_avatar": "{{username}}のアカウントが正常に作成されました！アバターがアップロードされました。",
+    "using_default_avatar": "デフォルトアバターを使用します。",
+    "avatar_upload_pending": "プロフィール画像はログイン後にアップロードされます。",
+    "login_to_new_account": "新しいアカウントにサインインするには、\"login\"コマンドを使用してください。"
+  },
+  "notification": {
+    "no_new_notifications": "新しい通知はありません",
+    "time_now": "今",
+    "accept": "承認",
+    "decline": "拒否",
+    "friend_request_title": "フレンドリクエスト",
+    "friend_request_message": "{{username}}さんがフレンドになりたがっています",
+    "game_invitation_title": "ゲーム招待",
+    "game_invitation_message": "{{username}}さんがゲームに招待しました",
+    "real_api_fetch_placeholder": "ここに実際のAPI通知の取得が行われます",
+    "fetch_error": "通知の取得に失敗しました:",
+    "mock_response_placeholder": "通知: {{id}}に対するモック{{action}}",
+    "real_api_response_placeholder": "通知: {{id}}に対する実際のAPI{{action}}応答が送信されます",
+    "response_error": "通知{{action}}失敗:"
+  },
+  "commandHandler": {
+    "unknown_command": "不明なコマンド: {{commandName}}。「help」と入力してコマンド一覧を表示してください。"
+  }
+}

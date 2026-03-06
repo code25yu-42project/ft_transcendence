@@ -1,0 +1,691 @@
+{
+  "terminal": {
+    "prompt": "$ ",
+    "initial_message_logged_out": "Welcome to ft_transcendence! Type 'login' or 'register' to begin.",
+    "welcome_message_logged_in": "Welcome back, {{username}}! Type 'help' for commands."
+  },
+  "userProfile": {
+    "default_username": "Player607",
+    "two_fa_status": "2FA {{status}}",
+    "two_fa_hint": "Use \"2fa enable/disable\" in terminal",
+    "game_stats_title": "Game Stats",
+    "stats_games": "Games",
+    "stats_wins": "Wins",
+    "stats_win_rate": "Win Rate",
+    "match_history_title": "Match History",
+    "tab_1v1": "1vs1",
+    "tab_tournament": "Tournament",
+    "no_1v1_matches": "No 1vs1 matches yet",
+    "no_tournament_matches": "No tournament matches yet",
+    "victory": "Victory",
+    "defeat": "Defeat",
+    "tournament_type": "Tournament",
+    "you": "You",
+    "versus": "vs",
+    "rank_prefix": "R",
+    "champion": "🏆 Champion",
+    "runner_up": "🥈 Runner-up",
+    "semi_finalist": "🥉 Semi-finalist",
+    "unknown_date": "Unknown Date",
+    "round": "Round {{num}}",
+    "unknown_player": "Unknown Player",
+    "versus_short": "vs",
+    "you_badge": "YOU",
+    "uploadingProfilePicture": "Uploading your profile picture...",
+    "profilePictureUploadedSuccessfully": "Profile picture uploaded successfully!",
+    "userProfileUpdatedWithNewAvatar": "🖼️ User profile updated with new avatar",
+    "failedToRefreshUserProfileAfterAvatarUpload": "Failed to refresh user profile after avatar upload:",
+    "avatarUploadFailed": "Avatar upload failed:",
+    "failedToUploadProfilePictureTryAgain": "Failed to upload profile picture. You can try again later with \"set avatar\" command.",
+    "uploadingAvatar": "Uploading avatar...",
+    "avatarUpdatedSuccessfully": "✅ Avatar updated successfully!",
+    "failedToUploadAvatar": "Failed to upload avatar",
+    "avatarUploadFailedWithMessage": "❌ Avatar upload failed: {{message}}",
+    "tournament_final": "Final",
+    "tournament_semifinal": "Semifinal {{num}}"
+  },
+  "loginModal": {
+    "welcome_back": "Welcome Back",
+    "sign_in_account": "Sign in to your account",
+    "email": "Email",
+    "enter_email": "Enter your email",
+    "password": "Password",
+    "enter_password": "Enter your password",
+    "sign_in": "Sign In",
+    "continue_with_google": "Continue with Google",
+    "no_account_signup": "Don't have an account? Sign up",
+    "signing_in": "Signing in...",
+    "google_login_failed": "Failed to initiate Google login. Please try again.",
+    "login_failed": "Login failed. Please check your credentials and try again."
+  },
+  "registerModal": {
+    "create_account": "Create Account",
+    "join_community": "Join our community",
+    "email": "Email",
+    "enter_email": "Enter your email",
+    "password": "Password",
+    "enter_password": "Enter your password",
+    "confirm_password": "Confirm Password",
+    "confirm_your_password": "Confirm your password",
+    "username": "Username",
+    "enter_username": "Enter your username",
+    "profile_picture_optional": "Profile Picture (Optional)",
+    "choose_image": "Choose Image",
+    "file_size_formats": "Max file size: 5MB. Supported formats: JPG, PNG, GIF, WEBP",
+    "sign_up_with_google": "Sign up with Google",
+    "already_have_account_signin": "Already have an account? Sign in",
+    "creating_account": "Creating account...",
+    "registration_failed_try_again": "Registration failed. Please try again.",
+    "failed_initiate_google_registration": "Failed to initiate Google registration. Please try again.",
+    "file_size_limit": "File size must be less than 5MB",
+    "invalid_image_file": "Please select a valid image file",
+    "please_wait_validation": "Please wait, still validating fields."
+  },
+  "twoFAModal": {
+    "enable_2fa_title": "Enable Two-Factor Authentication",
+    "setting_up_2fa": "Setting up 2FA...",
+    "scan_qr_code_instruction": "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)",
+    "manual_entry_code": "Manual entry code:",
+    "enter_verification_code": "Enter verification code",
+    "enable_2fa_button": "Enable 2FA",
+    "two_factor_authentication_title": "Two-Factor Authentication",
+    "enter_6_digit_code": "Enter the 6-digit code from your authenticator app",
+    "verification_code": "Verification code",
+    "disable_2fa_title": "Disable Two-Factor Authentication",
+    "enter_code_to_disable": "Enter your current 2FA code to disable two-factor authentication",
+    "current_verification_code": "Current verification code",
+    "disable_2fa_button": "Disable 2FA",
+    "enter_6_digit_code_error": "Please enter a 6-digit code",
+    "setup_data_not_found_error": "Setup data not found. Please refresh and try again.",
+    "enabling_2fa": "Enabling...",
+    "session_refreshed_error": "Session refreshed. Please scan the new QR code and try again.",
+    "setup_session_expired_error": "Setup session expired. Please close and reopen 2FA setup.",
+    "disabling_2fa": "Disabling...",
+    "qr_code_refreshed": "QR code refreshed for security",
+    "token_already_used_wait": "This code was already used. Please wait for a new code (30 seconds).",
+    "invalid_token_wait_new": "Invalid code. Please check the current code in your authenticator app and try again."
+  },
+  "gameEndModal": {
+    "victory": "Victory!",
+    "good_game": "Good Game!",
+    "congratulations": "Congratulations!",
+    "winner_announcement": "{{winnerName}} wins!",
+    "match_stats": "Match Stats",
+    "final_score": "Final Score",
+    "total_rounds": "Total Rounds",
+    "game_mode": "Game Mode",
+    "next_match": "Next Match",
+    "view_tournament_results": "View Tournament Results",
+    "view_profile": "View Profile",
+    "ai_won": "AI won the game",
+    "title": "Game Result",
+    "ai_difficulty": "AI Difficulty",
+    "ai_difficulty_easy": "Easy",
+    "ai_difficulty_medium": "Medium",
+    "ai_difficulty_hard": "Hard"
+  },
+  "gameSetupModal": {
+    "select_game_mode": "Select Game Mode",
+    "vs_ai": "VS AI",
+    "challenge_ai_opponent": "Challenge AI opponent",
+    "local": "Local",
+    "play_with_friends": "Play with friends",
+    "remote": "Remote",
+    "play_online": "Play online",
+    "select_opponent": "Select Opponent",
+    "search_friends": "Search friends...",
+    "send_invite": "Send Invite",
+    "no_friends_found": "No friends found",
+    "play_with_a_guest": "Play with a guest",
+    "tournament": "Tournament",
+    "play_tournament_with_3_guests": "Play tournament with 3 guests",
+    "enter_guest_names": "Enter {{count}} Guest Player Names",
+    "enter_guest_name": "Enter Guest Player Name",
+    "guest_player_nickname": "Guest Player{{number}} Nickname",
+    "enter_guest_player_name_placeholder": "Enter guest player{{number}} name...",
+    "enter_nicknames_hint": "Enter nicknames for the guest players (max 20 characters each)",
+    "enter_nickname_hint": "Enter a nickname for the guest player (max 20 characters)",
+    "start_game": "Start Game",
+    "ai_difficulty_title": "AI Difficulty",
+    "choose_challenge_level": "Choose your challenge level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "easy_description": "Slower reactions, more mistakes (Updates every 2 seconds)",
+    "medium_description": "Balanced gameplay, good challenge (Updates every 1 second)",
+    "hard_description": "Fast reactions, strategic play (Updates every 0.5 seconds)",
+    "start_ai_game": "Start AI Game"
+  },
+  "fileModal": {
+    "select_file": "Select File",
+    "click_or_drag_drop": "Click to select or drag & drop",
+    "max_size_formats": "Max size: {{size}} • {{formats}}",
+    "remove_file": "Remove file",
+    "file_size_too_large": "File size must be less than {{maxSize}}",
+    "file_type_not_supported": "File type not supported. Please select: {{accept}}",
+    "selectAvatarTitle": "Select Avatar"
+  },
+  "newTournamentTestModal": {
+    "title": "Tournament Vertical Flow Test",
+    "logged_in_user": "Logged-in User:",
+    "not_logged_in": "Not Logged In",
+    "login_required": "No logged-in user information. Please log in to use.",
+    "tournament_id": "Tournament ID:",
+    "start_tournament": "Start Tournament",
+    "enter_participant_names": "Enter participant nicknames:",
+    "logged_in_user_name": "Logged-in User: {{username}}",
+    "guest": "Guest {{guestNum}}",
+    "final_winner": "Final Winner: {{winnerName}}",
+    "tournament_details": "Tournament Details:",
+    "enter_all_guest_names": "Please enter all guest nicknames.",
+    "default_user_name": "User1",
+    "tournament_creation_failed": "Tournament creation failed",
+    "bracket": "Bracket",
+    "match_detail": "Match {{matchNum}}: {{player1}} vs {{player2}}",
+    "start_match": "Start Match {{matchNum}}",
+    "match_in_progress": "Match in progress...",
+    "match_completed": "Match completed. Winner: {{winner}}",
+    "select_match_winner": "Select winner for Match {{matchNum}}:",
+    "final_match_detail": "Final: {{player1}} vs {{player2}}",
+    "start_final": "Start Final",
+    "final_in_progress": "Final match in progress...",
+    "final_completed": "Final match completed. Winner: {{winner}}",
+    "select_final_winner": "Select winner for Final Match:",
+    "view_tournament_details": "View Tournament Details",
+    "tournament_details_fetch_failed": "Failed to fetch tournament details",
+    "bracket_title": "Tournament Bracket",
+    "match_start_prompt": "Match {{matchNum}} is ready. Click to start:",
+    "start_match_button": "Start Match {{matchNum}}",
+    "select_winner_prompt": "Select winner for Match {{matchNum}}:",
+    "final_start_prompt": "Final match is ready. Click to start:",
+    "start_final_button": "Start Final",
+    "select_final_winner_prompt": "Select winner for Final Match:",
+    "view_tournament_details_button": "View Tournament Details"
+  },
+  "common": {
+    "or": "OR",
+    "cancel": "Cancel",
+    "select": "Select",
+    "back": "Back",
+    "online": "Online",
+    "offline": "Offline",
+    "close": "Close",
+    "vs": "VS",
+    "confirm": "Confirm",
+    "dash": "-",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "verify": "Verify",
+    "verifying": "Verifying...",
+    "invalid_input": "Invalid input",
+    "error_occurred_try_again": "An error occurred. Please try again.",
+    "mock_data": "MOCK DATA",
+    "live_api": "LIVE API",
+    "bytes": "Bytes",
+    "kilobytes": "KB",
+    "megabytes": "MB",
+    "gigabytes": "GB",
+    "remove": "Remove",
+    "error": {
+      "unknownError": "Unknown error"
+    },
+    "status": {
+      "exists": "exists",
+      "notFound": "not found"
+    },
+    "player": {
+      "unknown": "Unknown"
+    },
+    "id": "ID"
+  },
+  "header": {
+    "title": "ECHO PONG v1.0.0"
+  },
+  "mainContent": {
+    "gameViewComingSoon": "Game View (Coming Soon)",
+    "welcomeMessage": "Welcome to ECHO PONG",
+    "loginPrompt": "Please login to continue"
+  },
+  "statusBar": {
+    "notLoggedIn": "Not logged in",
+    "route": "Route: ",
+    "authenticating": "Authenticating..."
+  },
+  "validation": {
+    "passwords_match": "Passwords match",
+    "email_already_registered": "Email is already registered.",
+    "username_already_taken": "Username is already taken.",
+    "passwords_do_not_match": "Passwords do not match",
+    "invalid_email_format": "Invalid email format",
+    "password_too_short": "Password must be at least 8 characters long.",
+    "password_too_long": "Password must be no more than 15 characters long.",
+    "password_meets_requirements": "Password meets all requirements",
+    "nickname_too_short": "Nickname must be at least 2 characters long.",
+    "nickname_too_long": "Nickname must be at most 12 characters long.",
+    "nickname_invalid_chars": "Nickname can only contain letters, numbers, or Korean characters.",
+    "email_required": "Email is required",
+    "password_required": "Password is required",
+    "password_length_invalid": "Password must be 8-15 characters long",
+    "password_no_digit": "Password must contain at least one digit (0-9)",
+    "password_no_lowercase": "Password must contain at least one lowercase letter (a-z)",
+    "password_no_uppercase": "Password must contain at least one uppercase letter (A-Z)",
+    "password_no_special_char": "Password must contain at least one special character (@#%&!$*)",
+    "nickname_required": "Nickname is required",
+    "nickname_length_invalid": "Nickname must be between 2 and 16 characters",
+    "invalid_url_format": "Please enter a valid URL",
+    "checking_availability": "Checking availability...",
+    "username_available": "Username is available.",
+    "email_available": "Email is available.",
+    "unable_to_check_availability": "Unable to check availability. Please try again.",
+    "Invalid email format.": "Invalid email format.",
+    "duplicate_nickname_warning": "Duplicate nickname exists."
+  },
+  "helpCommand": {
+    "api_status": "API Status",
+    "full_help_text": {
+      "true": "Available commands:\n  help       - Display this help message\n  profile    - View user profile (profile <username>)\n  play       - Start a game of Pong\n  logout     - Log out of current session\n  friend     - Manage friends (friend follow|unfollow|list)\n  2fa        - Manage two-factor authentication (2fa enable|disable|status)\n  set        - Update profile settings (set avatar|name)\n  lang       - Change language (lang en|ko|ja)\n  man        - Game manual (man controls|rules|ai|tournament|commands)\n  clear      - Clear the terminal screen",
+      "false": "Available commands:\n  help       - Display this help message\n  login      - Log into your account\n  register   - Create a new account\n  lang       - Change language (lang en|ko|ja)\n  man        - Game manual (man controls|rules|ai|tournament|commands)\n  clear      - Clear the terminal screen"
+    }
+  },
+  "manCommand": {
+    "usage": "Usage: man <section>",
+    "available_sections": "Available sections:\n  controls   - Game controls and shortcuts\n  rules      - Game rules and scoring\n  ai         - AI difficulty levels\n  tournament - Tournament mode guide\n  commands   - Terminal commands reference",
+    "unknown_section": "Unknown manual section: {{section}}",
+    "controls": {
+      "title": "🎮 GAME CONTROLS",
+      "content": "═══════════════════════════════════════════════════════════\n\n🕹️  PLAYER CONTROLS:\n   Player 1: W (up) / S (down)\n   Player 2: ↑ (up) / ↓ (down)\n\n⌨️  KOREAN KEYBOARD SUPPORT:\n   ㅈ (W position) / ㄴ (S position) - Player 1 controls\n\n🎯 GAME MODE CONTROLS:\n   • AI Mode: User controls right paddle (↑/↓) only\n   • Local Multiplayer: Both paddles can be controlled\n\n💡 TIP: Hold keys for smooth movement, tap for precise control"
+    },
+    "rules": {
+      "title": "📖 GAME RULES",
+      "content": "═══════════════════════════════════════════════════════════\n\n🏓 PONG GAMEPLAY:\n   • Hit the ball with your paddle to score\n   • Ball speed increases with each hit\n   • Prevent the ball from reaching your side\n\n🎯 SCORING SYSTEM:\n   • First to 3 points wins the round\n   • First to 3 rounds wins the match\n   • Points are scored when opponent misses\n\n🏆 MATCH TYPES:\n   • VS AI: Challenge computer opponents\n   • Local: Play with a guest on same device\n   • Tournament: 4-player bracket competition"
+    },
+    "ai": {
+      "title": "🤖 AI DIFFICULTY LEVELS",
+      "content": "═══════════════════════════════════════════════════════════\n\n🟢 EASY:\n   • Slow reaction time\n   • Makes occasional mistakes\n   • Good for beginners\n\n🟡 MEDIUM:\n   • Balanced gameplay\n   • Moderate challenge\n   • Recommended for most players\n\n🔴 HARD:\n   • Lightning-fast reflexes\n   • Nearly perfect accuracy\n   • For experienced players only\n\n💡 TIP: Start with Easy and work your way up!"
+    },
+    "tournament": {
+      "title": "🏆 TOURNAMENT MODE",
+      "content": "═══════════════════════════════════════════════════════════\n\n👥 TOURNAMENT SETUP:\n   • 4 players total (you + 3 guests)\n   • Single elimination bracket\n   • Semi-finals → Finals structure\n\n🎮 HOW IT WORKS:\n   1. Enter 3 guest player names\n   2. Tournament bracket is generated\n   3. Play your matches in order\n   4. Winner advances to next round\n\n🥇 TOURNAMENT REWARDS:\n   • Champion: Gold medal 🏆\n   • Runner-up: Silver medal 🥈\n   • Semi-finalist: Bronze medal 🥉\n\n💡 TIP: Tournament results are saved to your match history!"
+    },
+    "commands": {
+      "title": "💻 TERMINAL COMMANDS",
+      "content": "═══════════════════════════════════════════════════════════\n\n🔐 ACCOUNT COMMANDS:\n   login      - Sign into your account\n   register   - Create new account\n   logout     - Sign out\n   profile    - View user profiles\n\n🎮 GAME COMMANDS:\n   play       - Start a game of Pong\n   man        - Show game manual\n\n👥 SOCIAL COMMANDS:\n   friend     - Manage friends (follow/unfollow/list)\n\n⚙️  SETTINGS:\n   2fa        - Two-factor authentication\n   set        - Update profile (avatar/name)\n   lang       - Change language (en/ko/ja)\n   clear      - Clear terminal screen\n\n💡 TIP: Type any command without arguments to see usage help!"
+    }
+  },
+  "loginCommand": {
+    "already_logged_in": "You are already logged in.",
+    "failed_show_modal": "Failed to show login modal."
+  },
+  "registerCommand": {
+    "logout_first": "Please logout first to register a new account.",
+    "failed_show_modal": "Failed to show register modal."
+  },
+  "logoutCommand": {
+    "not_logged_in": "You are not logged in.",
+    "logged_out_success": "You have been logged out."
+  },
+  "friendCommand": {
+    "login_first": "Please login first to manage friends.",
+    "usage": "Usage: friend <follow|unfollow|list> [username]",
+    "follow_usage": "  friend follow <username>   - Follow a user",
+    "unfollow_usage": "  friend unfollow <username> - Unfollow a user",
+    "list_usage": "  friend list                - Show friends list",
+    "unknown_command": "Unknown friend command: {{subCommand}}",
+    "specify_username_to_follow": "Please specify a username to follow.",
+    "following_user": "Following user: {{username}}...",
+    "follow_success": "✅ Successfully followed {{username}}.",
+    "follow_failed": "❌ Failed to follow {{username}}. User may not exist or you may already be following them.",
+    "specify_username_to_unfollow": "Please specify a username to unfollow.",
+    "unfollowing_user": "Unfollowing user: {{username}}...",
+    "not_following": "You are not following {{username}}.",
+    "unfollow_success": "✅ Successfully unfollowed {{username}}.",
+    "unfollow_failed": "❌ Failed to unfollow {{username}}. You may not be following this user.",
+    "loading_friends": "Loading friends list...",
+    "empty_friends_list": "📝 Your friends list is empty.",
+    "add_friends_hint": "   Use \"friend follow <username>\" to add friends.",
+    "your_friends": "📋 Your Friends ({{count}}):",
+    "failed_load_friends": "❌ Failed to load friends list. Please try again."
+  },
+  "friend": {
+    "invalidResponseFormat": "Invalid response format",
+    "failedToAddFriend": "Failed to add friend",
+    "failedToRemoveFriend": "Failed to remove friend"
+  },
+  "profileCommand": {
+    "login_first": "Please login first to view profiles."
+  },
+  "playCommand": {
+    "login_first": "Please login first to play the game.",
+    "game_cancelled": "Game cancelled.",
+    "failed_start_game": "❌ Failed to start game. Please try again."
+  },
+  "twoFACommand": {
+    "login_first": "Please login first to manage 2FA settings.",
+    "google_2fa_not_available_1": "❌ 2FA is not available for Google OAuth users.",
+    "google_2fa_not_available_2": "Google accounts already use secure OAuth authentication.",
+    "google_2fa_not_available_3": "Additional 2FA setup is not required.",
+    "usage": "Usage: 2fa <enable|disable|status>",
+    "enable_usage": "  2fa enable  - Enable two-factor authentication",
+    "disable_usage": "  2fa disable - Disable two-factor authentication",
+    "status_usage": "  2fa status  - Check 2FA status",
+    "twofa_already_enabled": "🔒 2FA is already enabled on your account.",
+    "starting_setup": "Starting 2FA setup...",
+    "enable_success": "✅ 2FA enabled successfully!",
+    "account_more_secure": "Your account is now more secure.",
+    "setup_cancelled": "2FA setup cancelled.",
+    "failed_start_setup": "❌ Failed to start 2FA setup. Please try again.",
+    "twofa_already_disabled": "🔓 2FA is already disabled on your account.",
+    "starting_disable": "Starting 2FA disable process...",
+    "disable_success": "✅ 2FA disabled successfully.",
+    "account_security_updated": "Your account security has been updated.",
+    "disable_cancelled": "2FA disable process cancelled.",
+    "failed_start_disable": "❌ Failed to start 2FA disable. Please try again.",
+    "status_unavailable": "Unable to determine 2FA status. Please log in again.",
+    "current_status": "{{statusIcon}} 2FA status: {{status}}",
+    "account_protected": "Your account is protected by an additional layer of security.",
+    "consider_enabling": "Consider enabling 2FA for better account security."
+  },
+  "setCommand": {
+    "login_first": "Please login first to update your settings.",
+    "usage": "Usage: set <avatar|name> [new_name]",
+    "avatar_usage": "  set avatar     - Open avatar upload dialog",
+    "name_usage": "  set name <name>  - Update your display name",
+    "failed_open_avatar_upload": "❌ Failed to open avatar upload. Please try again.",
+    "set_name_usage": "Usage: set name <new_name>",
+    "set_name_example": "Example: set name NewNickname",
+    "provide_valid_name": "Please provide a valid name.",
+    "updating_name": "Updating name to {{newName}}...",
+    "name_update_success": "✅ Name updated successfully. Your new nickname is {{nickname}}.",
+    "failed_update_name": "❌ Failed to update name. Please try again."
+  },
+  "langCommand": {
+    "usage": "Usage: lang [en|ko|ja]",
+    "change_success": "Language changed to {{language}}.",
+    "change_failed": "Failed to change language to {{lang}}."
+  },
+  "auth": {
+    "sessionExpired": "Your session has expired. Please log in again.",
+    "loggedOutFromOtherTab": "You have been logged out from another tab.",
+    "loggedInFromOtherTab": "{{username}} has logged in from another tab.",
+    "loginAgainPrompt": "Please use the 'login' command to sign in again.",
+    "welcomeBack": "Welcome back, {{username}}!",
+    "typeHelp": "Type 'help' to see available commands.",
+    "googleLoginError": "An error occurred during Google login.",
+    "googleLoginConflict": "This account may already be registered. Try a regular login.",
+    "tryAgainLater": "Please try again later.",
+    "accountInUse": "This account is already in use. Please log out and try again.",
+    "twoFARequired": "Two-factor authentication required. Please enter your verification code.",
+    "twoFACancelled": "2FA verification cancelled.",
+    "twoFAVerifying": "Verifying 2FA code...",
+    "twoFAFailed": "2FA verification failed. Please try again.",
+    "twoFAFailedWithMessage": "2FA verification failed: {{message}}",
+    "invalidCode": "Invalid code",
+    "successfullyLoggedIn": "Successfully logged in.",
+    "successfullyLoggedInSessionTerminated": "Successfully logged in. Previous session was terminated.",
+    "loginFailed": "Login failed",
+    "invalidResponseFromServer": "Invalid response from server",
+    "registrationFailed": "Registration failed",
+    "authenticationRequired": "Authentication required",
+    "noAccessTokenForVerification": "No access token available for verification",
+    "noAccessTokenFor2FAInit": "No access token available for 2FA initialization",
+    "noAccessTokenFor2FAActivation": "No access token available for 2FA activation",
+    "twoFAVerificationFailed": "2FA verification failed",
+    "noAccessTokenFor2FADeactivation": "No access token available for 2FA deactivation",
+    "invalidApiResponseStructure": "Invalid API response structure: missing userInfo or me",
+    "invalidUserDataMissingName": "Invalid user data: missing name field"
+  },
+  "api": {
+    "genericError": "An error occurred while processing your request.",
+    "unauthorized": "Authentication required. Please log in again.",
+    "forbidden": "Access denied.",
+    "notFound": "The requested resource could not be found.",
+    "serverError": "A server error occurred. Please try again later.",
+    "networkError": "Please check your network connection and try again."
+  },
+  "baseApi": {
+    "cannotMakeRequestFromDisposedService": "Cannot make request from disposed service",
+    "mockLoadingFailed": "Mock loading failed",
+    "failedToLoadMockDataFor": "Failed to load mock data for",
+    "tokenRefreshedSuccessfully": "🔄 Token refreshed successfully in BaseApiService",
+    "tokenRefreshFailed": "Token refresh failed",
+    "authenticationFailed": "Authentication failed"
+  },
+  "user": {
+    "invalidApiResponseStructure": "Invalid API response structure: missing userInfo or me",
+    "invalidUserDataMissingName": "Invalid user data: missing name field",
+    "nameUpdateFailed": "Name update failed",
+    "userNotFoundOrNotInFriendsList": "User \"{{username}}\" is not in your friends list. Use 'friend follow {{username}}' to add them first."
+  },
+  "languages": {
+    "en": "English",
+    "ko": "Korean",
+    "ja": "Japanese"
+  },
+  "game": {
+    "client": {
+      "error": {
+        "insufficientPlayerData": "GameClient Error: Insufficient player data provided.",
+        "notEnoughPlayers": "GameClient Error: Not enough players in game info."
+      },
+      "log": {
+        "webSocketConnected": "[LOG] GameClient WebSocket connection successful",
+        "gameCanceledByServer": "Game canceled by server.",
+        "gameCanceledDuringPlay": "Game canceled by server during play."
+      },
+      "player": {
+        "defaultPlayer1": "Player 1",
+        "defaultPlayer2": "Player 2",
+        "defaultUserPlayer": "Player",
+        "defaultUserPlayer1": "Player 1",
+        "defaultGuestPlayer2": "Player 2"
+      }
+    },
+    "page": {
+      "log": {
+        "decodedUserId": "Decoded user ID from JWT:",
+        "tournamentCreated": "Tournament created:",
+        "localModeSelected": "Local mode selected, guest nickname:",
+        "tournamentOpponents": "Tournament opponents:",
+        "gameCanceledByUser": "Game canceled by user",
+        "handlingUnexpectedExit": "Handling unexpected exit - destroying game/tournament client",
+        "destroyingExistingTournamentClient": "Destroying existing tournament client",
+        "tournamentClientDecodedUserId": "Tournament client - Decoded user ID from JWT:",
+        "accessTokenStatus": "Access token from session storage:"
+      },
+      "error": {
+        "loginRequiredForTournament": "User must be logged in to participate in tournament",
+        "tournamentCreationFailed": "Tournament creation failed:",
+        "failedToCreateGameOrTournament": "Failed to create game or tournament:",
+        "guestNicknameRequired": "Guest nickname is required for local mode.",
+        "threeGuestNicknamesRequired": "Three guest nicknames are required for tournament mode.",
+        "unsupportedGameMode": "Unsupported game mode from setup modal:"
+      },
+      "alert": {
+        "loginRequiredForTournament": "You need to be logged in to participate in a tournament.",
+        "tournamentCreationRateLimit": "Tournament creation is already in progress. Please try again later.",
+        "tournamentCreationFailed": "Failed to create tournament: ",
+        "failedToStartGame": "An error occurred while starting the game."
+      },
+      "waitingScreen": {
+        "gameStarting": "Game Starting",
+        "waitingForServer": "Waiting for server..."
+      },
+      "button": {
+        "cancel": "Cancel"
+      }
+    },
+    "renderer": {
+      "playerInfo": {
+        "defaultPlayerInitial": "P",
+        "defaultPlayer1": "Player 1",
+        "defaultPlayer2": "Player 2"
+      },
+      "round": "Round {{round}}"
+    },
+    "inputHandler": {
+      "log": {
+        "activated": "[InputHandler] Activated - Local Multiplayer: {{isLocalMultiplayer}}"
+      }
+    }
+  },
+  "tournament": {
+    "client": {
+      "bracketModal": {
+        "title": "Tournament Bracket"
+      },
+      "error": {
+        "userIdRequired": "Current user ID is required to connect to tournament",
+        "matchInfoFetchFailed": "handleMatchFinish: Failed to fetch match information"
+      },
+      "alert": {
+        "connectionFailedUserId": "Failed to connect to tournament. User ID is required.",
+        "connectionError": "An error occurred during tournament connection."
+      },
+      "log": {
+        "connecting": "Connecting to tournament {{tournamentId}} with user ID {{currentUserId}}",
+        "startingTournament": "Starting tournament...",
+        "cancelingTournament": "Canceling tournament..."
+      },
+      "waitingScreen": {
+        "title": "🏆 Tournament Starting 🏆",
+        "preparingBracket": "Preparing tournament bracket...",
+        "initializing": "Initializing...",
+        "participantsTitle": "Tournament Participants:",
+        "currentUser": "Current User (ID: {{userId}})",
+        "guestPlayer": "Guest Player {{playerNum}}",
+        "tournamentId": "Tournament ID: {{tournamentId}}",
+        "autoStartTime": "⏳ Tournament will start automatically in 5 seconds..."
+      },
+      "button": {
+        "cancelTournament": "Cancel Tournament",
+        "startTournament": "🚀 Start Tournament",
+        "cancel": "❌ Cancel",
+        "starting": "🚀 Starting...",
+        "returnToMain": "Return to Main Menu"
+      },
+      "bracket": {
+        "invalidData": "Invalid bracket data",
+        "semiFinal1": "Semi-Final 1",
+        "final": "Final",
+        "semiFinal2": "Semi-Final 2"
+      },
+      "matchScreen": {
+        "title": "🏆 Tournament Match 🏆",
+        "starting": "Starting...",
+        "loadingGame": "Loading game..."
+      },
+      "endScreen": {
+        "title": "🏆 Tournament Complete! 🏆",
+        "winner": "Winner",
+        "finalResults": "Final Results:",
+        "firstPlace": "1st Place",
+        "secondPlace": "2nd Place: Runner-up",
+        "thirdPlace": "3rd Place: Third Place"
+      },
+      "modal": {
+        "waitingForTournament": "Waiting for tournament...",
+        "waitingForNextMatch": "Waiting for next match..."
+      },
+      "status": {
+        "waitingForNextMatch": "Waiting for next match...",
+        "startingTournament": "Starting tournament..."
+      },
+      "nextMatchScreen": {
+        "title": "🎉 Match Complete! 🎉",
+        "waitingForNextMatch": "Waiting for next match...",
+        "preparingNextRound": "Preparing next round...",
+        "pleaseWait": "Please wait while the tournament progresses."
+      },
+      "countdown": {
+        "startingIn": "Starting in {{countdown}}...",
+        "finished": "Countdown finished, starting tournament..."
+      },
+      "renderer": {
+        "vs": "vs",
+        "semifinal": "Semi-Final {{number}}",
+        "loading_bracket": "Loading bracket information...",
+        "match_number": "Match #{{matchId}}",
+        "you": "You",
+        "tournament_progress": "🏆 Tournament in Progress 🏆",
+        "match_result": "🏆 Match Result 🏆",
+        "winner": "Winner: {{winnerName}}",
+        "tournament_complete": "🏆 Tournament Complete! 🏆",
+        "champion": "Champion: {{winnerName}} - Congratulations!",
+        "next_match_in": "Next match in",
+        "game_starts_in": "Game starts in",
+        "home_button": "🏠 Return Home",
+        "cancel_tournament": "Leave Tournament",
+        "tournament_match_starting": "Tournament Match Starting",
+        "game_starting_soon": "Game starting soon...",
+        "get_ready": "Get ready!",
+        "tbd": "TBD"
+      },
+      "errorHandler": {
+        "error_title": "⚠️ Error",
+        "confirm": "Confirm",
+        "validation_errors": {
+          "invalid_user_id": "Invalid user ID.",
+          "invalid_tournament_id": "Invalid tournament ID.",
+          "invalid_match_data": "Invalid match data.",
+          "invalid_game_result": "Invalid game result data.",
+          "invalid_player_name": "Invalid player name.",
+          "invalid_game_score": "Invalid game score.",
+          "invalid_websocket_message": "Invalid message format.",
+          "invalid_data": "Invalid data."
+        },
+        "websocket_errors": {
+          "connection_error": "An error occurred during tournament connection. Please try again.",
+          "connection_closed": "Tournament connection has been lost.",
+          "timeout": "Tournament server connection timed out. Please try again.",
+          "authorization_error": "You do not have permission to join this tournament.",
+          "tournament_state_error": "Tournament has already ended or is not available to join."
+        },
+        "tournament_errors": {
+          "bracket_processing_error": "An error occurred while processing bracket information.",
+          "bracket_update_error": "An error occurred during bracket update.",
+          "match_starting_error": "An error occurred while starting the match.",
+          "tournament_end_error": "An error occurred while processing tournament end."
+        }
+      },
+      "tournament_start": "Tournament Start",
+      "match_start": "Match Start",
+      "player_id": "Player {{id}}"
+    }
+  },
+  "app": {
+    "loading_profile": "Loading profile for {{username}}...",
+    "failed_to_load_profile": "Failed to load user profile:",
+    "user_not_found": "User \"{{username}}\" not found or not accessible.",
+    "game_container_not_found_error": "Error: Game container not found.",
+    "game_ended_return_profile": "Game ended. Returning to profile.",
+    "starting_game": "Starting {{mode}} game...",
+    "game_cancelled": "Game cancelled.",
+    "game_start_error": "Error: Could not start the game. Please try again.",
+    "select_avatar": "Select Avatar",
+    "welcome_back": "Welcome back, {{username}}!",
+    "type_help_command": "Type \"help\" to see available commands.",
+    "account_created_success": "Account created successfully for {{username}}!",
+    "account_created_success_with_avatar": "Account created successfully for {{username}}! Avatar uploaded.",
+    "using_default_avatar": "Using default avatar.",
+    "avatar_upload_pending": "Profile picture will be uploaded after you log in.",
+    "login_to_new_account": "Please use the \"login\" command to sign in to your new account."
+  },
+  "notification": {
+    "no_new_notifications": "No new notifications",
+    "time_now": "now",
+    "accept": "Accept",
+    "decline": "Decline",
+    "friend_request_title": "Friend Request",
+    "friend_request_message": "{{username}} wants to be your friend",
+    "game_invitation_title": "Game Invitation",
+    "game_invitation_message": "{{username}} invited you to a game",
+    "real_api_fetch_placeholder": "Real API notification fetch would happen here",
+    "fetch_error": "Failed to fetch notifications:",
+    "mock_response_placeholder": "Mock {{action}} for notification: {{id}}",
+    "real_api_response_placeholder": "Real API {{action}} response would be sent for notification: {{id}}",
+    "response_error": "Failed to {{action}} notification:"
+  },
+  "commandHandler": {
+    "unknown_command": "Unknown command: {{commandName}}. Type 'help' for a list of commands."
+  }
+}
